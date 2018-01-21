@@ -2,4 +2,4 @@
 
 Here you will find informations about BeautyQuests usage.
 
-![](https://github.com/SkytAsul/BeautyQuests/blob/files/ruby.png)
+![](https://github.com/SkytAsul/BeautyQuests/blob/files/back%20beautyquests.png)

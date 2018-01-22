@@ -1,7 +1,8 @@
 **Welcome to the *Configuration* wiki page**
 
 Here is the default *config.yml* file :
-`    redoMinuts: 5
+
+    redoMinuts: 5
     lang: en
     checkUpdates: true
     enablePrefix: true

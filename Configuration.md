@@ -33,5 +33,3 @@ Let's look at this :
 | particles | true/false | Enable or disable particles |
 | fireworks | true/false | Enable or disable fireworks |
 | item | integer | Item who represents a quest in the Choose GUI |
-
-# In progress...

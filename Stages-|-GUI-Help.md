@@ -9,60 +9,13 @@ To create a new stage you have to **click on the slimeball** ; this si the resul
 
 We can see the **4 stages types** : _Find a NPC, Find a region, Bring back items **and** Kill mobs_
 
-<a name="abcd"></a>
+***
+<a name="npc"></a>
+### Find NPC
 
-TEST \#1
+When you choose this stage type, you obtain **this inventory** :
+![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages311.png)
 
-fniesuf
+Here you can choose to **create a NPC** or to **select an existing NPC**.
 
-feshfiousehf
-
-sfsehiuofhseio
-
-fniesuf
-
-feshfiousehf
-
-sfsehiuofhseio
-
-fniesuf
-
-feshfiousehf
-
-sfsehiuofhseio
-
-fesqniufh
-
-scrogneugneu
-
-fniesuf
-
-feshfiousehf
-
-sfsehiuofhseio
-
-fesqniufh
-
-scrogneugneu
-
-fniesuf
-
-feshfiousehf
-
-sfsehiuofhseio
-
-fesqniufh
-
-scrogneugneu
-
-fniesuf
-
-feshfiousehf
-
-sfsehiuofhseio
-
-fesqniufh
-
-scrogneugneu
-
-[ptdr link test](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#abcd)
+If you choose the first item, you will be redirected to [this inventory](https://github.com/SkytAsul/BeautyQuests/wiki/NPC-%7C-GUI-Help) (link in coming)

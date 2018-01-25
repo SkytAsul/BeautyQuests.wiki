@@ -11,11 +11,17 @@ We can see the **4 stages types** : _Find a NPC, Find a region, Bring back items
 
 ***
 <a name="npc"></a>
-### Find NPC
+## Find NPC
 
+### First step - creation
 When you choose this stage type, you obtain **this inventory** :
 ![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages311.png)
 
 Here you can choose to **create a NPC** or to **select an existing NPC**.
+* If you choose the first item, you will be redirected to [this inventory](https://github.com/SkytAsul/BeautyQuests/wiki/NPC-%7C-GUI-Help) (link in coming)
+* If you choose the second item, the inventory will close and you'll have to click on the needed NPC. _If you want to cancel, type "**cancel**" in the tchat_
 
-If you choose the first item, you will be redirected to [this inventory](https://github.com/SkytAsul/BeautyQuests/wiki/NPC-%7C-GUI-Help) (link in coming)
+After completing this step, the Stages inventory will reopen, with the new stage showed :
+![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages312.png)
+
+### Second step - edition of text

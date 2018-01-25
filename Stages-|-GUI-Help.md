@@ -8,3 +8,27 @@ To create a new stage you have to **click on the slimeball** ; this si the resul
 ![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages2.png)
 
 We can see the **4 stages types** : _Find a NPC, Find a region, Bring back items **and** Kill mobs_
+
+<a name="abcd"></a>
+
+TEST \#1
+
+fniesuf
+
+feshfiousehf
+
+sfsehiuofhseio
+
+fniesuf
+
+feshfiousehf
+
+sfsehiuofhseio
+
+fniesuf
+
+feshfiousehf
+
+sfsehiuofhseio
+
+[ptdr link test](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#abcd)

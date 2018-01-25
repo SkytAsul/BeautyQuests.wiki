@@ -10,18 +10,26 @@ To create a new stage you have to **click on the slimeball** ; this si the resul
 We can see the **4 stages types** : _Find a NPC, Find a region, Bring back items **and** Kill mobs_
 
 ***
-<a name="npc"></a>
 ## Find NPC
 
 ### First step - creation
 When you choose this stage type, you obtain **this inventory** :
+
 ![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages311.png)
 
 Here you can choose to **create a NPC** or to **select an existing NPC**.
-* If you choose the first item, you will be redirected to [this inventory](https://github.com/SkytAsul/BeautyQuests/wiki/NPC-%7C-GUI-Help) (link in coming)
-* If you choose the second item, the inventory will close and you'll have to click on the needed NPC. _If you want to cancel, type "**cancel**" in the tchat_
+* If you choose the first item, you will be **redirected** to [this inventory](https://github.com/SkytAsul/BeautyQuests/wiki/NPC-%7C-GUI-Help) (link in coming)
+* If you choose the second item, the inventory will close and **you'll have to click on the needed NPC**. _If you want to cancel, type "**cancel**" in the tchat_
 
-After completing this step, the Stages inventory will reopen, with the new stage showed :
+After completing this step, **the Stages inventory will reopen**, with the new stage showed :
+
 ![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages312.png)
 
 ### Second step - edition of text
+If you want to add **dialog**, **click** on the **book and quill item**.
+
+The inventory will close, and **you'll have to type special commands** in the tchat. _To get some help with the commands of the dialog editor, type "**help**" in the tchat_
+
+![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages313.png)
+
+When you have finished your dialog, type "**close**" in the tchat, and it will reopen the Stages inventory.

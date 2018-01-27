@@ -7,8 +7,8 @@ Here is the **default inventory** :
 To create a new stage you have to **click on the slimeball** ; this si the result after the click :
 ![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages2.png)
 
-We can see the **4 stages types** : _[Find a NPC](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help/#find-npc),
- [Find a region](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help/#find-region),
+We can see the **4 stages types** : _[Find a NPC](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#find-npc),
+ [Find a region](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#find-region),
  Bring back items **and**
  Kill mobs_
 
@@ -41,7 +41,7 @@ When you have finished your dialog, type "**close**" in the tchat, and it will r
 ## Find Region
 
 ### First step - creation
-When you choose this stage type, **the inventory will close**, you'll have to **write the name of the region** wanted in the tchat :
+When you choose this stage type, **the inventory will close** and you'll have to **write the name of the region** wanted in the tchat :
 
 ![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages321.png)
 
@@ -53,3 +53,33 @@ After completing this step, **the Stages inventory will reopen**, with the new s
 
 ### Second step - edition of region
 If you want to **edit the region**, **click** on the **paper item**, and follow the informations of the [first step](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#first-step---creation-1).
+
+***
+## Kill Mobs
+
+### First step - Creation
+When you choose this stage type, you obtain **this inventory** :
+
+![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages331.png)
+
+### First step - Creating mob
+**Click** on any empty slot **to add a mob**. After clicking, **this new inventory will open** :
+
+![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages332.png)
+
+It's the **datas** of thre mobs to kill :
+* The **redstone item** is to **change amount of mobs to kill**. When you click on it, **the inventory will close** and you'll have to **write the amount wanted** in the tchat :
+
+![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages333.png)
+
+* The **egg item** is to choose a **vanilla mob type** (_such as Creeper, PigZombie... Mooshroom Cow ?_). When you click on it, **this new inventory will open** :
+
+![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages334.png)
+
+Among all theses entity types you had to **choose the wanted**.
+
+* (**_IF YOU HAVE MythicMobs INSTALLED_**) And the **blaze powder item**, which allows to enter a **MythicMob mob name** in the tchat.
+
+When you have **finished your work**, click on the **diamond item**. (_if it's a **coal item**, it means that **you have not choosed** an Entity Type or a Mythic Mob_)
+
+### First step - Editing mobs in inventory

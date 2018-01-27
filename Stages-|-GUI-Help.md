@@ -33,3 +33,20 @@ The inventory will close, and **you'll have to type special commands** in the tc
 ![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages313.png)
 
 When you have finished your dialog, type "**close**" in the tchat, and it will reopen the Stages inventory.
+
+***
+## Find Region
+
+### First step - creation
+When you choose this stage type, **the inventory will close**, you'll have to **write the name of the region** wanted in the tchat :
+
+![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages321.png)
+
+**Trick :** _You can list all regions by /rg list_
+
+After completing this step, **the Stages inventory will reopen**, with the new stage showed :
+
+![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages322.png)
+
+### Second step - edition of region
+If you want to **edit the region**, **click** on the **paper item**, and follow the informations of the [first step](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#first-step---creation-1).

@@ -7,7 +7,10 @@ Here is the **default inventory** :
 To create a new stage you have to **click on the slimeball** ; this si the result after the click :
 ![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages2.png)
 
-We can see the **4 stages types** : _Find a NPC, Find a region, Bring back items **and** Kill mobs_
+We can see the **4 stages types** : _[Find a NPC](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help/#find-npc),
+ [Find a region](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help/#find-region),
+ Bring back items **and**
+ Kill mobs_
 
 ***
 ## Find NPC

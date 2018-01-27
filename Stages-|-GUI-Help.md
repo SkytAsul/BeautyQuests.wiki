@@ -83,3 +83,6 @@ Among all theses entity types you had to **choose the wanted**.
 When you have **finished your work**, click on the **diamond item**. (_if it's a **coal item**, it means that **you have not choosed** an Entity Type or a Mythic Mob_)
 
 ### First step - Editing mobs in inventory
+On the "Choose the mobs" inventory, **all your created mob datas** are showed :
+
+![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages335.png)

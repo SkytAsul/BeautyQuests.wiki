@@ -96,4 +96,4 @@ After completing this step, **the Stages inventory will reopen**, with the new s
 ![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages336.png)
 
 ### Fourth step - re-edition of mobs
-If you want to **edit the mobs datas**, **click** on the **sword item**, and follow the informations of the [second step](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#second-step---creating-mob).
+If you want to **edit the mobs datas**, **click** on the **sword item**, and follow the informations of the [first step](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#first-step---creation-2).

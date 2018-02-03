@@ -1,10 +1,10 @@
 **Welcome to the _GUI Help_ wiki section : _Stages GUI_**
 
 # Summary
-1. **Summary**
-2. **Starting**
-3. **Stages types**
-4. **Ending**
+1. **[Summary](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#summary)**
+2. **[Starting](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#starting)**
+3. **[Stages types](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#find-npc)**
+4. **[Ending](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#ending)**
 
 # Starting
 Here is the **default inventory** :
@@ -126,9 +126,8 @@ When you have finished, **the Stages inventory will reopen**, with the new stage
 
 ### Second step - edition of items and text
 
-If you want to add **dialog**, look at the [second step of the Find NPC stage](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#second-step---edition-of-text).
-
-If you want to **edit items**, click on the **diamond sword item**, and the first inventory will reopen ([first step](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#first-step---creation-3)).
+* If you want to add **dialog**, look at the [second step of the Find NPC stage](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#second-step---edition-of-text).
+* If you want to **edit items**, click on the **diamond sword item**, and the first inventory will reopen ([first step](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#first-step---creation-3)).
 
 ***
 # Ending

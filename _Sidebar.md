@@ -1,0 +1,11 @@
+**[Home](https://github.com/SkytAsul/BeautyQuests/wiki)**
+***
+
+**[Commands, permissions](https://github.com/SkytAsul/BeautyQuests/wiki/Commands,-permissions)**
+
+**[Configuration](https://github.com/SkytAsul/BeautyQuests/wiki/Configuration)**
+***
+
+**[Stages - GUI Help](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help)**
+
+**[NPC - GUI Help](https://github.com/SkytAsul/BeautyQuests/wiki/NPC-%7C-GUI-Help)**

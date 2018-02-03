@@ -96,4 +96,28 @@ After completing this step, **the Stages inventory will reopen**, with the new s
 ![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages336.png)
 
 ### Fourth step - re-edition of mobs
-If you want to **edit the mobs datas**, **click** on the **sword item**, and follow the informations of the [first step](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#first-step---creation-2).
+If you want to **edit the mobs datas**, **click** on the **stone sword item**, and follow the informations of the [first step](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#first-step---creation-2).
+
+***
+## Bring back Items
+
+### First step - creation
+When you choose this stage type, you obtain **this inventory** :
+
+![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages341.png)
+
+Here, you have only to **move items** you want to player bring back **in the inventory**, like **this** :
+
+![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages342.png)
+
+When you have finished, click on the diamond item, and a new inventory will open. To get some help, look at the [first step of the Find NPC stage](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#first-step---creation).
+
+When you have finished, **the Stages inventory will reopen**, with the new stage showed :
+
+![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages343.png)
+
+### Second step - edition of items and text
+
+If you want to add **dialog**, look at the [second step of the Find NPC stage](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#second-step---edition-of-text).
+
+If you want to **edit items**, click on the **diamond sword item**, and the first inventory will reopen ([first step](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#first-step---creation-3)).

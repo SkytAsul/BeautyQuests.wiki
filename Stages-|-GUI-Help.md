@@ -62,7 +62,7 @@ When you choose this stage type, you obtain **this inventory** :
 
 ![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages331.png)
 
-### First step - Creating mob
+### Second step - Creating mob
 **Click** on any empty slot **to add a mob**. After clicking, **this new inventory will open** :
 
 ![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages332.png)
@@ -82,7 +82,18 @@ Among all theses entity types you had to **choose the wanted**.
 
 When you have **finished your work**, click on the **diamond item**. (_if it's a **coal item**, it means that **you have not choosed** an Entity Type or a Mythic Mob_)
 
-### First step - Editing mobs in inventory
+### Third step - Editing mobs in inventory
 On the "Choose the mobs" inventory, **all your created mob datas** are showed :
 
 ![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages335.png)
+
+If you want to **add another mob**, click on another **empty slot** (_red stained glass pane_), and follow informations of the [second step](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#second-step---creating-mob).
+
+When you have **finished to create mobs datas**, click on the **diamond item**.
+
+After completing this step, **the Stages inventory will reopen**, with the new stage showed :
+
+![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stages336.png)
+
+### Fourth step - re-edition of mobs
+If you want to **edit the mobs datas**, **click** on the **sword item**, and follow the informations of the [second step](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#second-step---creating-mob).

@@ -45,3 +45,5 @@ Let's look at this :
 *To create your **own colors**, use **[this](https://www.w3schools.com/colors/colors_picker.asp)** kind of website :
 
 ![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/config12.png)
+
+First, **go the website** (link above). **Choose a color** among those of the hexagon, and **copy the three values** of the "rgb" line **in the configuration file**.

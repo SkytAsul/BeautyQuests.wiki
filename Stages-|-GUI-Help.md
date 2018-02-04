@@ -131,4 +131,4 @@ When you have finished, **the Stages inventory will reopen**, with the new stage
 
 ***
 # Ending
-When you have **finished** to create stages, **hit the _escape_ key** of your keyboard and **the next inventory will open**.
+When you have **finished** to create stages, **hit the _escape_ key** of your keyboard and **[the next inventory](https://github.com/SkytAsul/BeautyQuests/wiki/End-%7C-GUI-Help) will open**. (_link in coming_)

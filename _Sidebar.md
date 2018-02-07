@@ -9,3 +9,5 @@
 **[Stages - GUI Help](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help)**
 
 **[NPC - GUI Help](https://github.com/SkytAsul/BeautyQuests/wiki/NPC-%7C-GUI-Help)**
+
+**[End - GUI Help](https://github.com/SkytAsul/BeautyQuests/wiki/End-%7C-GUI-Help)**

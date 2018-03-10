@@ -7,7 +7,7 @@ And its arguments are :
 | Name        | Syntax   | Description                              |
 |-------------|----------|------------------------------------------|
 | create      |          | Open the Quest Create editor             |
-| edit        | id*    | Open the Quest Edit editor - In progress |
+| edit        | id*    | Open the Quest Edit editor - Experimental |
 | remove      | id*    | Remove a quest                           |
 | reload      |          | Reload configuration                     |
 | version     |          | Show plugin version                      |

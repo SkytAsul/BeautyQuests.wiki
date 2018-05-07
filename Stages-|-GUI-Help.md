@@ -4,7 +4,7 @@
 1. **[Summary](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#summary)**
 2. **[Starting](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#starting)**
 3. **[Stages types](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#find-npc)**
-4. **[Stage rewards](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help/_edit#stage-rewards)**
+4. **[Stage rewards](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#stage-rewards)**
 5. **[Ending](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#ending)**
 
 # Starting

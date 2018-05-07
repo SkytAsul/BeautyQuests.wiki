@@ -13,3 +13,5 @@
 **[NPC - GUI Help](https://github.com/SkytAsul/BeautyQuests/wiki/NPC-%7C-GUI-Help)**
 
 **[End - GUI Help](https://github.com/SkytAsul/BeautyQuests/wiki/End-%7C-GUI-Help)**
+
+**[Stage Rewards - GUI Help](https://github.com/SkytAsul/BeautyQuests/wiki/Stage-Rewards-%7C-GUI-Help)**

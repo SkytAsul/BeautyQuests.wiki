@@ -4,7 +4,8 @@
 1. **[Summary](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#summary)**
 2. **[Starting](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#starting)**
 3. **[Stages types](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#find-npc)**
-4. **[Ending](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#ending)**
+4. **[Stage rewards](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help/_edit#stage-rewards)**
+5. **[Ending](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#ending)**
 
 # Starting
 Here is the **default inventory** :
@@ -130,5 +131,9 @@ When you have finished, **the Stages inventory will reopen**, with the new stage
 * If you want to **edit items**, click on the **diamond sword item**, and the first inventory will reopen ([first step](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-%7C-GUI-Help#first-step---creation-3)).
 
 ***
+# Stage rewards
+For each stage, there is a **potato item** in the inventory. Click on it to **change rewards** of the stage. For more informations, **go to [this wiki page](https://github.com/SkytAsul/BeautyQuests/wiki/Stage-Rewards-%7C-GUI-Help)**.
+
+***
 # Ending
-When you have **finished** to create stages, **hit the _escape_ key** of your keyboard and **[the next inventory](https://github.com/SkytAsul/BeautyQuests/wiki/End-%7C-GUI-Help) will open**. (_link in coming_)
+When you have **finished** to create stages, **hit the _escape_ key** of your keyboard and **[the next inventory](https://github.com/SkytAsul/BeautyQuests/wiki/End-%7C-GUI-Help) will open**.

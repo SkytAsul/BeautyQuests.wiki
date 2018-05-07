@@ -1,5 +1,7 @@
 **Welcome to the *Commands* wiki page**
 
+# Command
+
 There is only _one_ command : **/quests**
 
 And its arguments are :
@@ -17,3 +19,11 @@ And its arguments are :
 | list        |          | List all quests                          |
 
 ***_If ID not specified, you will have to click on the NPC starter_**
+
+# Permissions
+
+**Permissions of BeautyQuests are pretty simple :**
+* _beautyquests.*_ : Give access to BeautyQuests whole (operators)
+* _beautyquests.command_ : Give access to the command, but not the parameters (players)
+* _beautyquests.command.*_ : Give access to the command whole (operators)
+* _beautyquests.command.**X**_ : Give access to the command /quests **X** (create, edit, remove...)​

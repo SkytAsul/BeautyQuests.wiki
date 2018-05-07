@@ -18,3 +18,15 @@ Here you can see the **5 actual rewards type** :
 It's an inventory with which you can choose **commands to execute at the end of the stage**.
 
 ![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stageEnd/21.png)
+
+The **command block item** is to change the command. When you click on it, **the inventory will close** and you'll have to **type the command _without /_ in the tchat**.
+
+![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stageEnd/22.png)
+
+The **grey dye item** is to toggle the _console mode_ : if enabled, the command will be **executed by the console**. Otherwise, it will be executed **by the player**.
+
+![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/stageEnd/23.png)
+
+***
+
+When you have finished, **click on the item in the middle of the inventory**. If it's a **coal item**, that means that you have not chosed any command. If it's a **diamond item**, click on it and you'll be redirected to the last inventory !

@@ -49,8 +49,7 @@ Let's look at this :
 | particleColor            | integer              | Red, green and blue values for the wanted color of the particles (only for _reddust, mobSpellAmbient and mobSpell_)*                                                                                                                                                                                                                                                                                                                                                               |
 | particleShape            | string of characters | Shape of particles (among: _point, near_)                                                                                                                                                                                                                                                                                                                                                                                                                                          
 |
-| particleConfigLocations  | array of string [X, Y...] | Where custom particles will be customized (available: START and NEAR)
-|
+| particleConfigLocations  | array of string      | Where custom particles will be customized (available: START and NEAR)                                                                                                                                     |
 
 *To create your **own colors**, use **[this](https://www.w3schools.com/colors/colors_picker.asp)** kind of website :
 

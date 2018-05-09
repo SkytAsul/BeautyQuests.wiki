@@ -26,6 +26,7 @@ Here is the default *config.yml* file :
       BLUE: 0
       GREEN: 255
     particleShape: point
+    particleConfigLocations: [START]
 
 Let's look at this :
 
@@ -46,7 +47,10 @@ Let's look at this :
 | item                     | integer              | Item who represents a quest in the Choose GUI                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | particleEffect           | string of characters | Name of particle (among: _explode, largeexplode, hugeexplode, fireworksSpark, bubble, splash, wake, suspended, depthSuspend, crit, magicCrit, smoke, largesmoke, spell, instantSpell, mobSpell, mobSpellAmbient, witchMagic, dripWater, dripLava, angryVillager, happyVillager, townaura, note, portal, enchantmenttable, flame, lava, footstep, cloud, reddust, snowballpoof, snowshovel, slime, heart, barrier, iconcrack, blockcrack, blockdust, droplet, take, mobappearance_) |
 | particleColor            | integer              | Red, green and blue values for the wanted color of the particles (only for _reddust, mobSpellAmbient and mobSpell_)*                                                                                                                                                                                                                                                                                                                                                               |
-| particleShape            | string of characters | Shape of particles (among: _point, near_)                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| particleShape            | string of characters | Shape of particles (among: _point, near_)                                                                                                                                                                                                                                                                                                                                                                                                                                          
+|
+| particleConfigLocations  | array of string [X, Y...] | Where custom particles will be customized (available: START and NEAR)
+|
 
 *To create your **own colors**, use **[this](https://www.w3schools.com/colors/colors_picker.asp)** kind of website :
 

@@ -24,3 +24,23 @@ https://www.spigotmc.org/resources/vault.34315/
 If you have PlaceholderAPI enabled, all custom messages with placeholders will be transformed to match with PAPI.
 
 https://www.spigotmc.org/resources/placeholderapi.6245/
+***
+### SkillAPI
+If SkillAPI is on your server and you have enabled the option "skillAPIoverride", all the xp gains will be skillapi experience.
+
+https://www.spigotmc.org/resources/skillapi.4824/
+***
+### HolographicDisplays
+HolographicDisplays will show an hologram above quests NPCs (configurable with the line "holoNPC" of the config.yml).
+
+https://dev.bukkit.org/projects/holographic-displays
+***
+### Jobs
+Jobs dependency allows to create a custom requirement : a job level needed to start the quest.
+
+https://www.spigotmc.org/resources/jobs-reborn.4216/
+***
+### Factions
+Factions allows another custom requirement : a faction who require to be inside to start the quest.
+
+https://www.spigotmc.org/resources/factions.1900/

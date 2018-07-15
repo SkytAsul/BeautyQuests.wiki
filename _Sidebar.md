@@ -5,6 +5,8 @@
 **[Commands, permissions](https://github.com/SkytAsul/BeautyQuests/wiki/Commands,-permissions)**
 
 **[Configuration](https://github.com/SkytAsul/BeautyQuests/wiki/Configuration)**
+
+**[Dependencies](https://github.com/SkytAsul/BeautyQuests/wiki/Dependencies)**
 ***
 **GUI Help**
 

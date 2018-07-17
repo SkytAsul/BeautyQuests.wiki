@@ -2,13 +2,14 @@
 
 In this inventory you'll set **all details** about the quest you want to create.
 
-![](https://github.com/SkytAsul/BeautyQuests/tree/files/gui-help/details/1.png)
+![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/details/1.png)
 
 There is plenty items there:
 * The grey dye is a **switch to enable/disable several using** of the same quest.
 * The name tag serves to **edit the name** of the quest. (**_necessary_**)
-* When you click on the door item, the **requirements inventory will open** and you'll be able to click on **each requirement** to add and configure them:
-![](https://github.com/SkytAsul/BeautyQuests/tree/files/gui-help/details/2.png)
+* When you click on the door item, the **requirements inventory will open** and you'll be able to click on **each requirement** to add and configure them: - (When you have finished, click on the diamond item to come back to the details GUI)
+
+![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/details/2.png)
 * When you click on the stone word, it will **open another inventory** where you'll be able to place **items rewards**.
 * The experience bottle is used to **edit the amount of experience** acquired at the end of the quest.
 * The redstone torch (_only with Vault_) will allow you to set a **permission reward**.

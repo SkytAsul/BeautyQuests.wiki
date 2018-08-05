@@ -1,24 +1,26 @@
 **Welcome to the *Commands* wiki page**
 
-# Command
+# Commands
 
 There is only _one_ command : **/quests**
 
 And its arguments are :
 
-| Name             | Syntax | Description                               |
-|------------------|--------|-------------------------------------------|
-| create           |        | Open the Quest Create editor              |
-| edit             | id*    | Open the Quest Edit editor                |
-| remove           | id*    | Remove a quest                            |
-| reload           |        | Reload configuration and datas            |
-| version          |        | Show plugin version                       |
-| save             |        | Do a manual save of datas                 |
-| finishAll        |        | Finish all quests in progress             |
-| seePlayer        | player | See datas of player                       |
-| resetPlayer      | player | Remove all datas of player                |
-| resetPlayerQuest | player | Remove datas for a single quest of player |
-| list             |        | List all quests                           
+| Name             | Syntax | Description                                             |
+|------------------|--------|---------------------------------------------------------|
+| create           |        | Open the Quest Create editor                            |
+| edit             | id*    | Open the Quest Edit editor                              |
+| remove           | id*    | Remove a quest                                          |
+| reload           |        | Reload configuration and datas                          |
+| version          |        | Show plugin version                                     |
+| save             |        | Do a manual save of datas                               |
+| finishAll        |        | Finish all quests in progress                           |
+| seePlayer        | player | See datas of player                                     |
+| resetPlayer      | player | Remove all datas of player                              |
+| resetPlayerQuest | player | Remove datas for a single quest of player               |
+| list             |        | List all quests                                         |
+|                  |        |                                                         |
+|    _**nothing**_        |        | Open the quests menu (list of quests in progress, etc.) |
 
 ***_If ID not specified, you will have to click on the NPC starter_**
 

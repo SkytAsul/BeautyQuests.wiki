@@ -6,16 +6,19 @@ Here is the default *config.yml* file :
     lang: en
     checkUpdates: true
     enablePrefix: true
+    saveCycle: 15
+    firstQuest: -1
     
     debug: false
     
     scoreboards: true
     showEmptyScoreboard: false
     playerQuestUpdateMessage: true
-    
+    playerStageStartMessage: true
     sounds: true
     fireworks: true
     skillAPIoverride: true
+    accountsHook: false
     holoNPC: "§8§lQuest NPC"
     questItem: "§e§oQuest Item"
     

@@ -36,7 +36,7 @@ HolographicDisplays will show an hologram above quests NPCs (configurable with t
 https://dev.bukkit.org/projects/holographic-displays
 ***
 ### Jobs
-Jobs dependency allows to create a custom requirement : a job level needed to start the quest.
+Jobs dependence allows to create a custom requirement : a job level needed to start the quest.
 
 https://www.spigotmc.org/resources/jobs-reborn.4216/
 ***
@@ -44,3 +44,13 @@ https://www.spigotmc.org/resources/jobs-reborn.4216/
 Factions allows another custom requirement : a faction who require to be inside to start the quest.
 
 https://www.spigotmc.org/resources/factions.1900/
+***
+### AccountsHook
+AccountsHook is a technical dependence who allows a player to have multiple accounts, and for each account the started and finished quests are not same. It's useful when you have a Classes plugin who supports AccountsHook.
+
+https://www.spigotmc.org/resources/accountshook.59491/
+***
+### dynmap
+If you have dynmap enabled on your server, BeautyQuests will show markers at the start NPCs of quests.
+
+https://www.spigotmc.org/resources/dynmap.274/

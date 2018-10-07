@@ -11,13 +11,13 @@ And its arguments are :
 | create           |        | Open the Quest Create editor                            |
 | edit             | id*    | Open the Quest Edit editor                              |
 | remove           | id*    | Remove a quest                                          |
-| reload           |        | Reload configuration and datas                          |
+| reload           |        | Reload configuration and datas (highly not recommended) |
 | version          |        | Show plugin version                                     |
 | save             |        | Do a manual save of datas                               |
 | finishAll        |        | Finish all quests in progress                           |
 | seePlayer        | player | See datas of player                                     |
 | resetPlayer      | player | Remove all datas of player                              |
-| resetPlayerQuest | player | Remove datas for a single quest of player               |
+| resetPlayerQuest | player [id*] | Remove datas for a single quest of player               |
 | list             |        | List all quests                                         |
 |                  |        |                                                         |
 |    _**nothing**_        |        | Open the quests menu (list of quests in progress, etc.) |

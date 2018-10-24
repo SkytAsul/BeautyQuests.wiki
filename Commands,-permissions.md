@@ -18,6 +18,7 @@ And its arguments are :
 | seePlayer        | player | See datas of player                                     |
 | resetPlayer      | player | Remove all datas of player                              |
 | resetPlayerQuest | player [id*] | Remove datas for a single quest of player               |
+| start | player [id*] | Start manually a quest for a player               |
 | list             |        | List all quests                                         |
 |                  |        |                                                         |
 |    _**nothing**_        |        | Open the quests menu (list of quests in progress, etc.) |

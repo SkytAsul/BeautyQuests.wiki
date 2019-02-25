@@ -54,3 +54,23 @@ https://www.spigotmc.org/resources/accountshook.59491/
 If you have dynmap enabled on your server, BeautyQuests will show markers at the start NPCs of quests.
 
 https://www.spigotmc.org/resources/dynmap.274/
+***
+### EpicBosses
+In the same way that MythicMobs, you will be able to choose custom EpicBosses in your Kill Mobs stages.
+
+https://www.spigotmc.org/resources/epicbosses-the-ultimate-bosses-plugin.34159/
+***
+### GPS
+If GPS is enabled on your server, BeautyQuests will show a compass when a player starts a "Find NPC" Stage.
+
+https://www.spigotmc.org/resources/gps-1-9-1-13-2-the-first-ever-minecraft-global-positioning-system.53672/
+***
+### mcMMO
+The mcMMO implementation adds a new requirement to BeautyQuests: a Skill Level Required for players to start the quest!
+
+https://www.spigotmc.org/resources/official-mcmmo-overhaul.64348/
+***
+### McCombatLevel
+Another custom requirement: a Combat Level Required (this plugin also requires mcMMO)
+
+https://dev.bukkit.org/projects/mccombatlevel

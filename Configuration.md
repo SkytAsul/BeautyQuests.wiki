@@ -1,54 +1,6 @@
 **Welcome to the *Configuration* wiki page**
 
-Here is the default *config.yml* file :
-
-    redoMinuts: 5
-    lang: en
-    minecraftTranslationsFile: null
-    checkUpdates: true
-    enablePrefix: true
-    saveCycle: 15
-    firstQuest: -1
-    maxLaunchedQuests: 0
-    
-    debug: false
-    
-    scoreboards: true
-    showEmptyScoreboard: false
-    
-    playerQuestUpdateMessage: true
-    playerStageStartMessage: true
-    allowPlayerCancelQuest: false
-    sounds: true
-    fireworks: true
-    mobsProgressBar: false
-    progressBarTimeoutSeconds: 15
-    
-    skillAPIoverride: true
-    accountsHook: false
-    splittedAdvancementPlaceholderMax: 3
-    hologramsHeight: 0.0
-    holoNPC: "§8§lQuest NPC"
-    holoLaunchItemName: BOOK
-    holoTalkItemName: COAL
-    dynmap:
-      markerSetName: "Quests"
-      markerIcon: "bookshelf"
-    
-    item: BOOK
-    pageItem: ARROW
-    questItem: "§e§oQuest Item"
-    itemNameColor: "§6"
-    itemAmountColor: "§e"
-    
-    particles: true
-    particleEffect: redstone
-    particleColor:
-      RED: 255
-      BLUE: 0
-      GREEN: 255
-    particleShape: point
-    particleConfigLocations: [START]
+## [Look here](https://github.com/SkytAsul/BeautyQuests/blob/master/src/config.yml) for the default *config.yml* file.
 
 ### Let's look at this :
 
@@ -91,7 +43,6 @@ Here is the default *config.yml* file :
 | particleEffect                    | string of characters | Name of particle (among: _barrier, block_crack, block_dust, bubble_column_up, bubble_pop, cloud, crit, crit_magic, current_down, damage_indicator, dolphin, dragon_breath, drip_lava, drip_water, enchantment_table, end_rod, explosion_huge, explosion_large, explosion_normal, falling_dust, fireworks_spark, flame, footstep, heart, item_crack, item_take, lava, mob_appearance, nautilus, note, portal, redstone, slime, smoke_large, smoke_normal, snow_shovel, snowball, spell, spell_instant, spell_mob, spell_mob_ambient, spell_witch, spit, squid_ink, suspended, suspended_depth, sweep_attack, totem, town_aura, villager_angry, villager_happy, water_bubble, water_drop, water_splash, water_wake_) |
 | particleColor                     | integer              | Red, green and blue values for the wanted color of the particles (only for _reddust, mobSpellAmbient and mobSpell_)*                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 | particleShape                     | string of characters | Shape of particles (among: _point, near, bar, exclamation_)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| particleConfigLocations           | array of strings     | Where custom particles will be showed (available: START and TALK). _If you don't know how to make an array, see below_                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 
 *To create your **own colors**, use **[this](https://www.w3schools.com/colors/colors_picker.asp)** kind of website :
 

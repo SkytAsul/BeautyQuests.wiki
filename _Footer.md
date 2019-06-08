@@ -1,3 +1,3 @@
-# Wiki in writing...
+# Questions, issues or ideas?
 
-_Sorry for your eyes, but my english level is quite bad, I'm french ! Too bad for you :stuck_out_tongue_winking_eye:_
+Join the official SkytAsul's Plugin Support Discord server: https://discord.gg/H8fXrkD

@@ -32,3 +32,7 @@ And its arguments are :
 * _beautyquests.command_ : Give access to the command, but not the parameters (players)
 * _beautyquests.command.*_ : Give access to the command whole (operators)
 * _beautyquests.command.**X**_ : Give access to the command /quests **X** (create, edit, remove...)​
+
+# Using placeholders
+
+If you want to use placeholders in messages, you have to write them upper case, e.g. "{PLAYER}".

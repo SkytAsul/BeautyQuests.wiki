@@ -40,7 +40,7 @@ HolographicDisplays will show a hologram above quest NPCs which is configurable 
 Download: https://dev.bukkit.org/projects/holographic-displays
 ***
 ### Jobs
-Jobs you allows to enable a custom requirement: Job level
+Jobs allows you to enable a custom requirement: Job level
 
 Download: https://www.spigotmc.org/resources/jobs-reborn.4216/
 ***
@@ -70,11 +70,11 @@ GPS will show a compass when a player starts the stage type "Find NPC".
 Download: https://www.spigotmc.org/resources/gps-1-9-1-13-2-the-first-ever-minecraft-global-positioning-system.53672/
 ***
 ### mcMMO
-McMMO adds a new requirement: "Skill level required"
+McMMO allows you to enable a custom requirement: "Skill level required"
 
 Download: https://www.spigotmc.org/resources/official-mcmmo-overhaul.64348/
 ***
 ### McCombatLevel (mcMMO required)
-Another custom requirement: "Combat level required"
+McCombatLevel allows you to enable a custom requirement: "Combat level required"
 
 Download: https://dev.bukkit.org/projects/mccombatlevel

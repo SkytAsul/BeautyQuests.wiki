@@ -1,76 +1,80 @@
-## BeautyQuests supports a large number of others plugins to add functionnalities with them :
+## BeautyQuests supports a large number of other plugins to add features with them:
 
 ### Citizens (required)
-Citizens is the "main" plugin required because it's his NPCs who can starts quests (by clicking on they).
+Citizens is the required "main" plugin for BeautyQuests. It's needed to have NPCs for the quests.
 
-https://dev.bukkit.org/projects/citizens
+Official plugin page: https://www.spigotmc.org/resources/citizens.13811/
+
+Newest stable build (for free): https://ci.citizensnpcs.co/job/Citizens2/lastStableBuild/
+
+Note: BeautyQuests is not responsible for unwanted changes in the world that this plugin made, see https://www.spigotmc.org/resources/citizens.13811/updates.
 ***
 ### WorldGuard
-WorldGuard allows to create a new type of stage : find a region (useful when you want to create things like dungeons)
+WorldGuard allows you to create a new stage type: Find region
 
-https://dev.bukkit.org/projects/worldguard
+Download: https://dev.bukkit.org/projects/worldguard
 ***
 ### MythicMobs
-The MythicMobs compatibility allows to add custom mobs in Kill Mobs stage type.
+MythicMobs allows you to add custom mobs in the "Kill mobs" stage type.
 
-https://www.spigotmc.org/resources/mythicmobs.5702
+Download: https://www.spigotmc.org/resources/mythicmobs.5702
 ***
 ### Vault
-Vault hooker will permit to give money or permissions as rewards at the end of stages or quests !
+Vault gives you the ability to give money or permissions as end rewards of stages or quests.
 
-https://www.spigotmc.org/resources/vault.34315/
+Download: https://www.spigotmc.org/resources/vault.34315/
 ***
 ### PlaceholderAPI
 If you have PlaceholderAPI enabled, all custom messages with placeholders will be transformed to match with PAPI.
 
-https://www.spigotmc.org/resources/placeholderapi.6245/
+Download: https://www.spigotmc.org/resources/placeholderapi.6245/
 ***
 ### SkillAPI
-If SkillAPI is on your server and you have enabled the option "skillAPIoverride", all the xp gains will be skillapi experience.
+SkillAPI turns the normal xp gain into the SkillAPI experience, if the option `skillAPIoverride` is enabled.
 
-https://www.spigotmc.org/resources/skillapi.4824/
+Download: https://www.spigotmc.org/resources/skillapi.4824/
 ***
 ### HolographicDisplays
-HolographicDisplays will show an hologram above quests NPCs (configurable with the line "holoNPC" of the config.yml).
+HolographicDisplays will show a hologram above quest NPCs which is configurable in the config with the option `holoNPC`.
 
-https://dev.bukkit.org/projects/holographic-displays
+Download: https://dev.bukkit.org/projects/holographic-displays
 ***
 ### Jobs
-Jobs dependence allows to create a custom requirement : a job level needed to start the quest.
+Jobs you allows to enable a custom requirement: Job level
 
-https://www.spigotmc.org/resources/jobs-reborn.4216/
+Download: https://www.spigotmc.org/resources/jobs-reborn.4216/
 ***
 ### Factions
-Factions allows another custom requirement : a faction who require to be inside to start the quest.
+Factions provides a custom requirement: A faction you have to be joined.
 
-https://www.spigotmc.org/resources/factions.1900/
+Download: https://www.spigotmc.org/resources/factions.1900/
 ***
 ### AccountsHook
-AccountsHook is a technical dependence who allows a player to have multiple accounts, and for each account the started and finished quests are not same. It's useful when you have a Classes plugin who supports AccountsHook.
+AccountsHook allows you to have multiple accounts. Each account has separated quests.
 
-https://www.spigotmc.org/resources/accountshook.59491/
+Download: https://www.spigotmc.org/resources/accountshook.59491/
 ***
-### dynmap
-If you have dynmap enabled on your server, BeautyQuests will show markers at the start NPCs of quests.
+### Dynmap
+On the Dynmap you will see markers of the quest starters.
 
-https://www.spigotmc.org/resources/dynmap.274/
+Download: https://www.spigotmc.org/resources/dynmap.274/
 ***
 ### EpicBosses
-In the same way that MythicMobs, you will be able to choose custom EpicBosses in your Kill Mobs stages.
+MythicMobs allows you to add custom EpicBosses in the "Kill mobs" stage type.
 
-https://www.spigotmc.org/resources/epicbosses-the-ultimate-bosses-plugin.34159/
+Download: https://www.spigotmc.org/resources/epicbosses-the-ultimate-bosses-plugin.34159/
 ***
 ### GPS
-If GPS is enabled on your server, BeautyQuests will show a compass when a player starts a "Find NPC" Stage.
+GPS will show a compass when a player starts the stage type "Find NPC".
 
-https://www.spigotmc.org/resources/gps-1-9-1-13-2-the-first-ever-minecraft-global-positioning-system.53672/
+Download: https://www.spigotmc.org/resources/gps-1-9-1-13-2-the-first-ever-minecraft-global-positioning-system.53672/
 ***
 ### mcMMO
-The mcMMO implementation adds a new requirement to BeautyQuests: a Skill Level Required for players to start the quest!
+McMMO adds a new requirement: "Skill level required"
 
-https://www.spigotmc.org/resources/official-mcmmo-overhaul.64348/
+Download: https://www.spigotmc.org/resources/official-mcmmo-overhaul.64348/
 ***
-### McCombatLevel
-Another custom requirement: a Combat Level Required (this plugin also requires mcMMO)
+### McCombatLevel (mcMMO required)
+Another custom requirement: "Combat level required"
 
-https://dev.bukkit.org/projects/mccombatlevel
+Download: https://dev.bukkit.org/projects/mccombatlevel

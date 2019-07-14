@@ -29,6 +29,8 @@ And its arguments are :
 
 **Permissions of BeautyQuests are pretty simple :**
 * _beautyquests.*_ : Give access to BeautyQuests whole (operators)
+* _beautyquests.start_ : Allow players to start quests (players)
+* _beautyquests.seeId_ : Allow players to see quests' IDs in the main GUI (operators)
 * _beautyquests.command_ : Give access to the command, but not the parameters (players)
 * _beautyquests.command.*_ : Give access to the command whole (operators)
 * _beautyquests.command.**X**_ : Give access to the command /quests **X** (create, edit, remove...)​

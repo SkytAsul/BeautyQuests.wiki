@@ -2,7 +2,7 @@
 ***
 **General**
 
-**[Commands, permissions](https://github.com/SkytAsul/BeautyQuests/wiki/Commands,-permissions)**
+**[Commands & Permissions](https://github.com/SkytAsul/BeautyQuests/wiki/Commands-&-Permissions)**
 
 **[Configuration](https://github.com/SkytAsul/BeautyQuests/wiki/Configuration)**
 

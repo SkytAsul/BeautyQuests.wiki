@@ -1,6 +1,6 @@
 **Welcome to the *Configuration* wiki page**
 
-## [Look here](https://github.com/SkytAsul/BeautyQuests/blob/master/src/config.yml) for the default *config.yml* file.
+## [Look here](https://raw.githubusercontent.com/SkytAsul/BeautyQuests/master/core/src/main/resources/config.yml) for the default *config.yml* file.
 
 ### Let's look at this :
 
@@ -46,7 +46,7 @@
 
 *To create your **own colors**, use **[this](https://www.w3schools.com/colors/colors_picker.asp)** kind of website :
 
-![](https://github.com/SkytAsul/BeautyQuests/blob/files/gui-help/config12.png)
+![](https://raw.githubusercontent.com/SkytAsul/BeautyQuests/files/media/gui-help/config12.png)
 
 First, **go the website** (link above). **Choose a color** among those of the hexagon, and **copy the three values** of the "rgb" line **in the configuration file**.
 

@@ -17,3 +17,6 @@
 **[NPC – GUI Help](https://github.com/SkytAsul/BeautyQuests/wiki/NPC-–-GUI-Help)**
 
 **[End – GUI Help](https://github.com/SkytAsul/BeautyQuests/wiki/End-–-GUI-Help)**
+***
+**For developers**
+**[How to build](https://github.com/SkytAsul/BeautyQuests/wiki/How-to-build-BeautyQuests)**

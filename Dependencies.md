@@ -10,7 +10,7 @@ Newest stable build (for free): https://ci.citizensnpcs.co/job/Citizens2/lastSta
 Note: BeautyQuests is not responsible for unwanted changes in the world that this plugin made, see https://www.spigotmc.org/resources/citizens.13811/updates.
 ***
 ### WorldGuard
-WorldGuard allows you to create a new stage type: Find region
+WorldGuard allows you to create a new stage type: **Find Region**, and a requirement: **Region Requirement**
 
 Download: https://dev.bukkit.org/projects/worldguard
 ***
@@ -22,20 +22,26 @@ Download: https://www.spigotmc.org/resources/mythicmobs.5702
 ### Vault
 Vault gives you the ability to give money or permissions as end rewards of stages or quests.
 
+It also features a new requirement: **Money Requirement**.
+
 Download: https://www.spigotmc.org/resources/vault.34315/
 ***
 ### PlaceholderAPI
 If you have PlaceholderAPI enabled, all custom messages with placeholders will be transformed to match with PAPI.
+
+A new requirement is also included: **Placeholder Requirement**.
 
 Download: https://www.spigotmc.org/resources/placeholderapi.6245/
 ***
 ### SkillAPI
 SkillAPI turns the normal xp gain into the SkillAPI experience, if the option `skillAPIoverride` is enabled.
 
+It also include a new requirement: **Class Requirement**.
+
 Download: https://www.spigotmc.org/resources/skillapi.4824/
 ***
 ### HolographicDisplays
-HolographicDisplays will show a hologram above quest NPCs which is configurable in the config with the option `holoNPC`.
+HolographicDisplays will show configurable holograms above quest NPCs with text and items. If ProtocolAPI is installed, holograms will only be visible for players within quests.
 
 Download: https://dev.bukkit.org/projects/holographic-displays
 ***
@@ -60,12 +66,12 @@ On the Dynmap you will see markers of the quest starters.
 Download: https://www.spigotmc.org/resources/dynmap.274/
 ***
 ### EpicBosses
-MythicMobs allows you to add custom EpicBosses in the "Kill mobs" stage type.
+BeautyQuests allows you to add custom EpicBosses in the "Kill mobs" stage type. *currently outdated*
 
 Download: https://www.spigotmc.org/resources/epicbosses-the-ultimate-bosses-plugin.34159/
 ***
 ### GPS
-GPS will show a compass when a player starts the stage type "Find NPC".
+GPS will show a compass when a player starts the stage type "Find NPC" or "Go to Location".
 
 Download: https://www.spigotmc.org/resources/gps-1-9-1-13-2-the-first-ever-minecraft-global-positioning-system.53672/
 ***
@@ -78,3 +84,9 @@ Download: https://www.spigotmc.org/resources/official-mcmmo-overhaul.64348/
 McCombatLevel allows you to enable a custom requirement: "Combat level required"
 
 Download: https://dev.bukkit.org/projects/mccombatlevel
+***
+### Boss™
+BeautyQuests allows you to add custom Boss™ mobs in the "Kill mobs" stage type.
+
+Download: https://www.spigotmc.org/resources/46497/
+***

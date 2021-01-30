@@ -9,4 +9,19 @@ Now, you will need to get the `fr.skytasul.quests.structure.Quest` instance of t
 * You can use `QuestsAPI#getQuestsStarteds(PlayerAccount account)`, `QuestsAPI#getQuestsUnstarted(PlayerAccount account)` and `QuestsAPI#getQuestsFinished(PlayerAccount account)` if you want lists of quests specific for a player.
 
 # Getting status
-WIP
+Now you have the `PlayerAccount` and `Quest` instances, let's head to the real part of the problem.
+
+There are three cases:
+
+### The quest is in progress
+This means that `Quest#hasStarted(PlayerAccount)` returns `true`.
+
+To get the description of the quests, use `quest.getBranchesManager().getPlayerBranch(account).getDescriptionLine(account, Source.SCOREBOARD)`. (you can replace `Source.SCOREBOARD` by whichever source you'd like among: `SCOREBOARD, MENU, PLACEHOLDER, FORCESPLIT, FORCELINE`)
+
+WARNING: `Quest#hasFinished(PlayerAccount)` *may* return `true` as some quests can be done multiple times.
+
+### The quest is finished
+This means that `Quest#hasStarted(PlayerAccount)` returns `false`.
+
+### The quest has never started
+This means that `Quest#hasStarted(PlayerAccount)` *and* `Quest#hasFinished(PlayerAccount)` returns `false`.

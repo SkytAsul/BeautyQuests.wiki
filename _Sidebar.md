@@ -21,3 +21,5 @@
 **For developers**
 
 **[How to build](https://github.com/SkytAsul/BeautyQuests/wiki/How-to-build-BeautyQuests)**
+
+**[How to get quest status](https://github.com/SkytAsul/BeautyQuests/wiki/API---Get-player-quest-status)**

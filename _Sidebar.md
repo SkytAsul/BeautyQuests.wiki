@@ -26,4 +26,4 @@
 ***
 **Misc.**
 
-WorkInProgress
+**[Quest types](https://github.com/SkytAsul/BeautyQuests/wiki/Quest-types)**

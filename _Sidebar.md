@@ -1,4 +1,4 @@
-**[Home](https://github.com/SkytAsul/BeautyQuests/wiki)**
+## **[Home](https://github.com/SkytAsul/BeautyQuests/wiki)**
 ***
 ### **General**
 

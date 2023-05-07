@@ -2,11 +2,9 @@
 ***
 **General**
 
-**[Commands & Permissions](https://github.com/SkytAsul/BeautyQuests/wiki/Commands-&-Permissions)**
+*(New version of general)*
 
-**[Configuration](https://github.com/SkytAsul/BeautyQuests/wiki/Configuration)**
-
-**[Dependencies](https://github.com/SkytAsul/BeautyQuests/wiki/Dependencies)**
+**[Creating a quest](https://github.com/SkytAsul/BeautyQuests/wiki/Create-a-quest)
 ***
 **GUI Help**
 
@@ -26,4 +24,13 @@
 ***
 **Misc.**
 
-**[Quest types](https://github.com/SkytAsul/BeautyQuests/wiki/Quest-types)**
+**[Stage types](https://github.com/SkytAsul/BeautyQuests/wiki/Quest-types)**
+***
+**General (old)**
+
+**[Commands & Permissions](https://github.com/SkytAsul/BeautyQuests/wiki/Commands-&-Permissions)**
+
+**[Configuration](https://github.com/SkytAsul/BeautyQuests/wiki/Configuration)**
+
+**[Dependencies](https://github.com/SkytAsul/BeautyQuests/wiki/Dependencies)**
+***

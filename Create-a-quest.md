@@ -1,5 +1,3 @@
-# Create a quest
-
 ## Opening the GUI
 First, use the command `/quest create` and then the quest creation GUI will appear.
 

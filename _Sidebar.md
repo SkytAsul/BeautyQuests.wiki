@@ -1,6 +1,6 @@
 **[Home](https://github.com/SkytAsul/BeautyQuests/wiki)**
 ***
-**General**
+# **General**
 
 *(New version of general)*
 

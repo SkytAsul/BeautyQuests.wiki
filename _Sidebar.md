@@ -4,7 +4,7 @@
 
 *(New version of general)*
 
-**[Creating a quest](https://github.com/SkytAsul/BeautyQuests/wiki/Create-a-quest)
+**[Creating a quest](https://github.com/SkytAsul/BeautyQuests/wiki/Create-a-quest)**
 ***
 **GUI Help**
 

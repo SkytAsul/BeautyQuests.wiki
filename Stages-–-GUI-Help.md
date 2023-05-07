@@ -1,3 +1,5 @@
+`This page is outdated! It's going to be rewritten soon! Sorry for the inconvenience.`
+
 **Welcome to the _GUI Help_ wiki section : _Stages GUI_**
 
 # Summary

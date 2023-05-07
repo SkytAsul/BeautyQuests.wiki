@@ -1,12 +1,12 @@
 **[Home](https://github.com/SkytAsul/BeautyQuests/wiki)**
 ***
-# **General**
+### **General**
 
 *(New version of general)*
 
 **[Creating a quest](https://github.com/SkytAsul/BeautyQuests/wiki/Create-a-quest)**
 ***
-**GUI Help**
+### **GUI Help**
 
 **[Stages – GUI Help](https://github.com/SkytAsul/BeautyQuests/wiki/Stages-–-GUI-Help)**
 
@@ -16,13 +16,13 @@
 
 **[End – GUI Help](https://github.com/SkytAsul/BeautyQuests/wiki/End-–-GUI-Help)**
 ***
-**For developers**
+### **For developers**
 
 **[How to build](https://github.com/SkytAsul/BeautyQuests/wiki/How-to-build-BeautyQuests)**
 
 **[How to get quest status](https://github.com/SkytAsul/BeautyQuests/wiki/API-–-Get-player-quest-status)**
 ***
-**Misc.**
+### **Misc.**
 
 **[Stage types](https://github.com/SkytAsul/BeautyQuests/wiki/Quest-types)**
 ***

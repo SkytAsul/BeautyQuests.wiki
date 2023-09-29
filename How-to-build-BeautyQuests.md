@@ -9,18 +9,24 @@ Firstly, you'll need to download the sources on your computer. For this, downloa
 ***
 
 ## Second step: setup maven project
-There is a lot of tutorials on how to do that on the Web, so I will not explain everything. Just now that BeautyQuests is a project with _modules_: it means that the core, the distribution and the NMS modules have separated pom.xml files (and a parent one). Please pay attention to that.
+There is a lot of tutorials on how to do that on the Web, so I will not explain everything. Just now that BeautyQuests is a project with _modules_: it means that the api, the implementation, the distribution and the NMS modules have separated pom.xml files (and a parent one). Please pay attention to that.
 
 ***
 
 ## Third step: Manage unused libraries
 BeautyQuests has a lot of integrations, and some of them are premium plugins or do not have maven repositories.
-### Maven manipulation
+
 The workaround used to implement those integrations in the code is to force maven to install JARs in your local workspace. To facilitate the manipulations, I created [this script](https://github.com/SkytAsul/BeautyQuests/blob/master/core/libs.sh) which can be ran with the arguments `<maven binary path> <jars directory>`.
-If you don't have some jars or don't want to use them, remove the sections concerning JARs you don't need/have in _core/pom.xml_.
+
+Most integrations are grouped together in the `integrations` maven module, which makes it easier to deal with.
+
+If you don't want to package any of the integrations in the build you are doing, simply exclude the `integrations` module and you'll be good.
+Otherwise, if you simply want to remove some integrations, follow those steps:
+### Maven manipulation
+Remove the sections concerning the dependencies you want to exclude from _integrations/pom.xml_.
 ### Code manipulation
-Each dependency has an associated class file, in the package `fr.skytasul.quests.utils.compatibility`, usually named after the name of the plugin. You can delete every classes that are no longer used after deleting their corresponding section from _core/pom.xml_. After that, go to [fr.skytasul.quests.utils.compatibility.DependenciesManager](https://github.com/SkytAsul/BeautyQuests/blob/master/core/src/main/java/fr/skytasul/quests/utils/compatibility/DependenciesManager.java) and delete each piece of code corresponding to previously removed dependencies.
+Each dependency has an associated class file, in the package `fr.skytasul.quests.integrations`, usually named after the name of the plugin. You can delete every classes that are no longer used after the previous instructions. After that, go to `fr.skytasul.quests.integrations.IntegrationsLoader` and delete each piece of code corresponding to previously removed dependencies.
 
 ***
 ## Finale step: Building!
-Now you can finally build the plugin! I personally recommend `mvn clean package`, but you can use the _install_ goal as well if you want to use BeautyQuests' API in your own plugins.
+Now you can finally build the plugin! `mvn clean install` should do it. The JAR that can be put in the `/plugins` folder of your server is generated under `/target`.

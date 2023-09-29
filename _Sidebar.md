@@ -17,6 +17,7 @@
 **[End – GUI Help](https://github.com/SkytAsul/BeautyQuests/wiki/End-–-GUI-Help)**
 ***
 ### **For developers**
+**[API](https://github.com/SkytAsul/BeautyQuests/wiki/API)**
 
 **[How to build](https://github.com/SkytAsul/BeautyQuests/wiki/How-to-build-BeautyQuests)**
 

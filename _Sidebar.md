@@ -26,6 +26,8 @@
 ### **Misc.**
 
 **[Stage types](https://github.com/SkytAsul/BeautyQuests/wiki/Quest-types)**
+
+**[Placeholders](https://github.com/SkytAsul/BeautyQuests/wiki/Placeholders)**
 ***
 **General (old)**
 

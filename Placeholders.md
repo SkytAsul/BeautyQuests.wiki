@@ -34,6 +34,11 @@ Most of them are contextual: it means for instance that the stage placeholders a
 * `mobs_percentage`: percentage of mobs done / total mobs
 * `mobs_name`: name of the mobs for the action
 
+## _Shared between stages with multiple `<object_type>`_
+* _all placeholders from Stages_
+* `<object_type>`, `<object_type>_remaining|done|total|percentage|name`: informations about the objects, see "Entity stage"
+* `<object_type>_<id>_remaining|done|total|percentage|name`: informations about the `id`-th object, see "Entity stage"
+
 ## "Breed animals" stage
 * _all placeholders from Entity stages_
 
@@ -58,6 +63,9 @@ Most of them are contextual: it means for instance that the stage placeholders a
 * _all placeholders from Stages_
 * `damage_remaining|done|total|percentage`: informations about the damage, see "Entity stage"
 * `target_mobs`: list of mobs applicable for this stage
+
+## "Kill mobs" stage
+* _all placeholders from [Stages with multiple `mobs`](#shared-between-stages-with-multiple-object_type)_
 
 <!--- Todo continue --->
 

@@ -8,4 +8,4 @@ If you have questions anyway, consider asking on the Discord server and someone 
 We recommend watching this Kasaisora video to get started, while we revamp the wiki. (Click below)
 [![Kasaisora video](https://user-images.githubusercontent.com/79107714/236683669-ce71b451-71ee-4303-80d2-263c26723a8e.png)](https://youtu.be/8IdcfDs0ekE)
 
-There is a [Chinese wiki](available)!
+There is a [Chinese wiki](https://plugins.yizhan.wiki/ShortDoc/BeautyQuests) available!

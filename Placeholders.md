@@ -42,6 +42,9 @@ Most of them are contextual: it means for instance that the stage placeholders a
 ## "Breed animals" stage
 * _all placeholders from Entity stages_
 
+## "Tame animals" stage
+* _all placeholders from Entity stages_
+
 ## "Bring items to NPC" stage
 * _all placeholders from "Talk to NPC" stage_
 * `items`: formatted list of items, following the `stage description` section in `config.yml`
@@ -66,6 +69,12 @@ Most of them are contextual: it means for instance that the stage placeholders a
 
 ## "Kill mobs" stage
 * _all placeholders from [Stages with multiple `mobs`](#shared-between-stages-with-multiple-object_type)_
+
+## "Break blocks" stage
+* _all placeholders from [Stages with multiple `blocks`](#shared-between-stages-with-multiple-object_type)_
+
+## "Place blocks" stage
+* _all placeholders from [Stages with multiple `blocks`](#shared-between-stages-with-multiple-object_type)_
 
 <!--- Todo continue --->
 

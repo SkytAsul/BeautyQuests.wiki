@@ -36,7 +36,7 @@ Most of them are contextual: it means for instance that the stage placeholders a
 
 ## _Shared between stages with multiple `<object_type>`_
 * _all placeholders from Stages_
-* `<object_type>`: preformatted information about the objects, following the stage description.item formats section in config.yml
+* `<object_type>`: preformatted information about the objects, following the `stage description.item formats` section in config.yml
 * `<object_type>_remaining|done|total|percentage|name`: informations about the objects, see "Entity stage"
 * `<object_type>_<id>_remaining|done|total|percentage|name`: informations about the `id`-th object, see "Entity stage"
 

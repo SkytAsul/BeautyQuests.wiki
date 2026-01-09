@@ -6,6 +6,9 @@ Most of them are contextual: it means for instance that the stage placeholders a
 > [!WARNING]
 > This list is not yet exhaustive
 
+## Placeholders format
+All placeholders are usable with the `{key}` format, where `key` is the placeholder itself. To say it literally, you have to write the placeholder enclosed in curly braces.
+
 ***
 
 # Quest placeholders

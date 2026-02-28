@@ -1,7 +1,7 @@
 The plugin has an internal placeholders system.
 
 Those placeholders may be used in stage description messages, in most in-game messages, in quest description...  
-Most of them are contextual: it means for instance that the stage placeholders are only available in the context of a stage description (shown in scoreboard, in GUI...).
+Most of them are **contextual**: it means for instance that the stage placeholders are only available in the context of a stage description (shown in scoreboard, in GUI...).
 
 > [!WARNING]
 > This list is not yet exhaustive
@@ -79,6 +79,18 @@ All placeholders are usable with the `{key}` format, where `key` is the placehol
 
 ## "Place blocks" stage
 * _all placeholders from [Stages with multiple `blocks`](#shared-between-stages-with-multiple-object_type)_
+
+## "Melt items" stage
+* _all placeholders from [Stages with multiple `items`](#shared-between-stages-with-multiple-object_type)_
+
+## "Fish items" stage
+* _all placeholders from [Stages with multiple `items`](#shared-between-stages-with-multiple-object_type)_
+
+## "Consume/eat/drink items" stage
+* _all placeholders from [Stages with multiple `items`](#shared-between-stages-with-multiple-object_type)_
+
+## "Enchant items" stage
+* _all placeholders from [Stages with multiple `items`](#shared-between-stages-with-multiple-object_type)_
 
 <!--- Todo continue --->
 

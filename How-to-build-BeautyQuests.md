@@ -9,18 +9,22 @@ Firstly, you'll need to download the sources on your computer. For this, downloa
 ***
 
 ## Second step: setup maven project
-There is a lot of tutorials on how to do that on the Web, so I will not explain everything. Just now that BeautyQuests is a project with _modules_: it means that the api, the implementation, the distribution and the NMS modules have separated pom.xml files (and a parent one). Please pay attention to that.
+There are a lot of tutorials on how to do that on the Web, so I will not explain everything. Just know that BeautyQuests is a project with _modules_: it means that the api, the implementation, the distribution, Spigot, Paper and the NMS modules have separated pom.xml files (and a parent one). Please pay attention to that.
 
 ***
 
-## Third step: Manage unused libraries
+## Third step: manage unused libraries
 BeautyQuests has a lot of integrations, and some of them are premium plugins or do not have maven repositories.
 
-The workaround used to implement those integrations in the code is to force maven to install JARs in your local workspace. To facilitate the manipulations, I created [this script](https://github.com/SkytAsul/BeautyQuests/blob/master/core/libs.sh) which can be ran with the arguments `<maven binary path> <jars directory>`.
+The workaround used to implement those integrations in the code is to force maven to install JARs in your local workspace. To facilitate the manipulations, I created [this script](https://github.com/SkytAsul/BeautyQuests/blob/master/integrations/libs.sh) which can be ran like this:
+```sh
+./libs.sh <maven binary path> <jars directory>
+```
 
 Most integrations are grouped together in the `integrations` maven module, which makes it easier to deal with.
 
-If you don't want to package any of the integrations in the build you are doing, simply exclude the `integrations` module and you'll be good.
+If you don't want to package any of the integrations in the build you are doing, simply exclude the `integrations` module from the parent `pom.xml` and from `dist/pom.xml` and you'll be good.
+
 Otherwise, if you simply want to remove some integrations, follow those steps:
 ### Maven manipulation
 Remove the sections concerning the dependencies you want to exclude from _integrations/pom.xml_.
@@ -28,5 +32,15 @@ Remove the sections concerning the dependencies you want to exclude from _integr
 Each dependency has an associated class file, in the package `fr.skytasul.quests.integrations`, usually named after the name of the plugin. You can delete every classes that are no longer used after the previous instructions. After that, go to `fr.skytasul.quests.integrations.IntegrationsLoader` and delete each piece of code corresponding to previously removed dependencies.
 
 ***
-## Finale step: Building!
-Now you can finally build the plugin! `mvn clean install` should do it. The JAR that can be put in the `/plugins` folder of your server is generated under `/target`.
+## Fourth step: preparing NMS
+
+Since we need to access some internal methods (usually named NMS), we need to depend on specific packages. For Spigot, the artifacts containing NMS are available in a CodeMC repository so there is nothing to do. For Paper, we are using a plugin that takes care of it but it should be invoked before the first build.
+
+In the main directory, run the following:
+```sh
+mvn -pl paper paper-nms:init
+```
+
+***
+## Finale step: building!
+Now you can finally build the plugin! `mvn clean install` should do it. The JAR is generated under `/target`. You can now put it in the `plugins` folder of your server.

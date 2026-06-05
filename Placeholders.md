@@ -92,6 +92,10 @@ All placeholders are usable with the `{key}` format, where `key` is the placehol
 ## "Enchant items" stage
 * _all placeholders from [Stages with multiple `items`](#shared-between-stages-with-multiple-object_type)_
 
+## "Play some time" stage
+* `time_remaining_human`: a human-readable string of the time left (e.g. "2 hours and 3 minutes")
+* `time_remaining|done|total|percentage`: information about the time in milliseconds, see "Entity stage"
+
 <!--- Todo continue --->
 
 ## "Talk to NPC" stage

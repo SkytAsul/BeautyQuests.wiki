@@ -1,7 +1,4 @@
-**:construction: Wiki is Work In Progress**
+**:warning: This Wiki is deprecated**
 
-Please note that the Wiki pages are currently under rewriting and are, for most of them, outdated.
-
-**:question: Questions, issues, or ideas?**
-
-Join the official Plugin Support Discord server by SkytAsul: **https://discord.gg/H8fXrkD**
+The documentation has migrated to its new [dedicated website](https://beautyquests.skytasul.fr).
+Most pages of this old Wiki pages outdated.
